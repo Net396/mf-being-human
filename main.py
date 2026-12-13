@@ -6,7 +6,7 @@ missing taxes tutorial are the complaints. Closes with two stars.
 import os
 
 TEXT = (
-    "Great graphics, terrible battery life, mandatory sleep DLC, "
+    "Stunning graphics, terrible battery life, mandatory sleep DLC, "
     "and the tutorial never explains taxes. ★★☆☆☆"
 )
 
